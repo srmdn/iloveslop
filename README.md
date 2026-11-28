@@ -228,6 +228,8 @@ Start at the site: https://srmdn.github.io/iloveslop/
 
 Then the [Slop Index](https://srmdn.github.io/iloveslop/slop-index.html), which scores twelve real landing pages with the same rulebook and finds that almost nobody clears 50.
 
+Then the [Slop Gallery](https://srmdn.github.io/iloveslop/gallery.html), two fictional pages built from a topic, one trinity and one zigzag, both at 97.
+
 Then [RESLOP.md](./RESLOP.md) for three runs of the reverse direction, with the pages, the scores, and the named misses.
 
 Then `slop.md` for the rules, `DIRECTION.md` for the direction, `skills/` when your agent needs depth on one thing.

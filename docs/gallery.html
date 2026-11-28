@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slop Gallery | iloveslop</title>
+<meta name="description" content="Fictional landing pages built with the iloveslop rulebook. Two layouts, two palettes, one score.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Slop Gallery | iloveslop">
+<meta property="og:description" content="Fictional landing pages built with the iloveslop rulebook. Two layouts, two palettes, one score.">
+<meta property="og:url" content="https://srmdn.github.io/iloveslop/gallery.html">
+<meta property="og:image" content="https://srmdn.github.io/iloveslop/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/css/install.css">
+<style>
+  .gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 22px; }
+  .template { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+  .preview { display: flex; align-items: center; justify-content: center; min-height: 150px; padding: 20px; text-align: center; color: #fff; font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; border: 0; }
+  .preview.velvet { background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%); }
+  .preview.pawfolio { background: linear-gradient(135deg, #f97316 0%, #ec4899 100%); }
+  .preview:hover { color: #fff; filter: brightness(1.06); }
+  .template .body { display: flex; flex: 1; flex-direction: column; padding: 18px 20px 20px; }
+  .template h3 { margin: 0 0 6px; color: var(--head); font-size: 1.1rem; }
+  .template p { margin: 0 0 12px; color: var(--muted); font-size: 0.92rem; line-height: 1.6; }
+  .template .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; font-size: 0.78rem; color: var(--muted); }
+  .template .meta span { border: 1px solid var(--line); border-radius: 999px; padding: 3px 9px; }
+  .template .meta .score { color: #7ef0c0; font-weight: 700; }
+  .template .links { display: flex; gap: 14px; margin-top: auto; font-size: 0.9rem; }
+  @media (max-width: 680px) {
+    .gallery { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="logo" href="./">💜 iloveslop</a>
+  <div class="nav-links">
+    <a href="rules.html">Rules</a>
+    <a href="slop-index.html">Index</a>
+    <a href="reslop.html">Reslop</a>
+    <a href="gallery.html" class="active">Gallery</a>
+    <a href="install.html">Install</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <p class="kicker">the examples</p>
+  <h1>Slop Gallery 🖼️</h1>
+  <p class="sub">Fictional pages, built with the rulebook. Two layouts, two palettes, one score.</p>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <p>Every page here is fictional. No real brands, customers, or assets. Both are live, and both were scored by the same checker.</p>
+    <div class="gallery">
+      <article class="template">
+        <a class="preview velvet" href="templates/velvet-pause.html">Velvet Pause</a>
+        <div class="body">
+          <h3>Velvet Pause</h3>
+          <p>A premium SaaS for putting a pin in things. Enterprise prices, executive quiet, one very expensive pause.</p>
+          <div class="meta"><span>trinity</span><span>indigo-violet</span><span class="score">97/100</span></div>
+          <div class="links"><a href="templates/velvet-pause.html">View template</a><a href="https://github.com/srmdn/iloveslop/blob/main/docs/templates/velvet-pause.html">View source</a></div>
+        </div>
+      </article>
+      <article class="template">
+        <a class="preview pawfolio" href="templates/pawfolio.html">Pawfolio</a>
+        <div class="body">
+          <h3>Pawfolio</h3>
+          <p>A premium petshop for animals with executive presence. Strategic stillness, premium patience, one bowl with a roadmap.</p>
+          <div class="meta"><span>zigzag</span><span>orange-pink</span><span class="score">97/100</span></div>
+          <div class="links"><a href="templates/pawfolio.html">View template</a><a href="https://github.com/srmdn/iloveslop/blob/main/docs/templates/pawfolio.html">View source</a></div>
+        </div>
+      </article>
+    </div>
+    <p>Both score 97 inside this repository because R33 reads the git history. Copy either file outside a repo and the same page scores 100. The landing page stays at 91 on purpose.</p>
+  </section>
+
+  <section>
+    <h2>How these were made</h2>
+    <p>Each page started from a one-line topic, not a source URL. The five build skills handled the look, the copy came from the topic, and the scorer ran until the page stopped at 90 or higher.</p>
+    <p>Want another? <a href="install.html">Install the skills</a> and ask your agent for one. Or start from <code>make</code> and refine it.</p>
+  </section>
+
+  <section class="notice">
+    <h2>What is not here</h2>
+    <p>No real brands, no real customers, no screenshots of other people's products, and no model names. Those pages stay local. The gallery only publishes fictional examples.</p>
+  </section>
+
+  <p class="back"><a href="./">← Back to the slop</a></p>
+
+</main>
+
+<footer class="footer">
+  <p>iloveslop · MIT · built on purpose</p>
+</footer>
+
+</body>
+</html>

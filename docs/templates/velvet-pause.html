@@ -1,0 +1,403 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="description" content="A seamless, powerful, intuitive platform for giving the smallest possible decision the largest possible sense of importance and more.">
+<title>Velvet Pause</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #0b0714;
+  color: rgba(255,255,255,0.42);
+  font: 400 1rem/1.7 Inter, system-ui, sans-serif;
+}
+button, input, a {
+  font: inherit;
+  outline: none;
+}
+h1, h2, h3 {
+  color: #fff;
+  font-weight: 600;
+  line-height: 1.15;
+}
+h1 {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  max-width: 850px;
+  margin: 18px auto;
+}
+h2 {
+  font-size: 2rem;
+  margin: 0 0 20px;
+}
+h3 {
+  font-size: 1.2rem;
+}
+p {
+  margin: 0 0 18px;
+}
+.shell {
+  width: min(1120px, calc(100% - 48px));
+  margin: auto;
+}
+.hero {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+  padding: 18px 0 72px;
+  text-align: center;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+  color: white;
+}
+.brand {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: white;
+}
+.nav-note {
+  color: rgba(255,255,255,0.72);
+  font-size: .8rem;
+}
+.hero-content {
+  padding: 55px 0 0;
+}
+.eyebrow {
+  display: inline-block;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+  border-radius: 999px;
+  padding: 7px 18px;
+  color: white;
+  font-size: .8rem;
+}
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 28px;
+  color: rgba(11,7,20,0.68);
+}
+.actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.btn {
+  display: inline-block;
+  padding: 13px 26px;
+  border-radius: 999px;
+  text-decoration: none;
+  border: 0;
+  color: #fff;
+  transition: background-color 600ms cubic-bezier(0.9, 0.2, 0.3, 1.2), color 600ms cubic-bezier(0.9, 0.2, 0.3, 1.2);
+}
+.primary {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+  box-shadow: 0 20px 60px rgba(99,102,241,0.25);
+}
+.ghost {
+  background: rgba(255,255,255,0.08);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.35);
+}
+.btn:hover {
+  background-color: #151024;
+  color: #d8c8ff;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 32px;
+}
+.card {
+  background: #151024;
+  border-radius: 20px;
+  padding: 28px;
+  border: 0;
+  box-shadow: 0 20px 60px rgba(99,102,241,0.25);
+}
+.card h3 {
+  margin: 14px 0;
+}
+.card p {
+  margin: 0;
+}
+.card .icon {
+  line-height: 1.4;
+}
+.icon {
+  font-size: 1.7rem;
+}
+.section {
+  margin-top: 96px;
+}
+.center {
+  text-align: center;
+}
+.narrow {
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.panel {
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+  padding: 42px;
+}
+.marquee {
+  overflow: hidden;
+  border-radius: 20px;
+  margin-top: 30px;
+  background: #151024;
+}
+.track {
+  display: flex;
+  width: max-content;
+  animation: marquee 24s linear infinite;
+}
+.track span {
+  display: block;
+  padding: 20px 48px;
+  color: rgba(255,255,255,0.42);
+  font-weight: 600;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.stat {
+  color: white;
+  font-size: 3.6rem;
+  font-weight: 600;
+  line-height: 1;
+}
+blockquote {
+  margin: 0;
+  color: rgba(255,255,255,0.42);
+  font-size: 1.3rem;
+}
+cite {
+  display: block;
+  font-size: 1rem;
+  font-style: normal;
+  margin-top: 18px;
+}
+.faq-item {
+  padding: 20px 0;
+}
+.faq-item h3 {
+  margin: 0 0 12px;
+}
+.faq-item p {
+  margin: 0;
+}
+input::placeholder {
+  color: rgba(255,255,255,0.42);
+}
+.actions input {
+  min-width: 200px;
+}
+input {
+  background: #151024;
+  color: rgba(255,255,255,0.42);
+  border: 0;
+  border-radius: 999px;
+  padding: 14px 22px;
+  max-width: 100%;
+}
+footer {
+  margin-top: 96px;
+  padding: 40px 0;
+}
+.cookie {
+  border-radius: 20px;
+  padding: 18px 24px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 600ms ease, transform 600ms ease;
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 600px) {
+  .section {
+    margin-top: 64px;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .hero-content {
+    padding-top: 40px;
+  }
+  .nav-note {
+    display: none;
+  }
+  .panel {
+    padding: 28px;
+  }
+  .mobile-squeeze {
+    width: calc(100% + 6px);
+  }
+  footer {
+    margin-top: 64px;
+  }
+}
+</style>
+</head>
+<body>
+<section class="hero reveal">
+  <div class="shell">
+    <nav>
+      <span class="brand">Velvet Pause</span>
+      <span class="nav-note">A premium moment of almost nothing</span>
+    </nav>
+    <div class="hero-content">
+      <span class="eyebrow">A very important pause</span>
+      <h1>Unlock the power of putting a pin in it ✨</h1>
+      <p>A seamless, powerful, intuitive way to make a tiny hesitation feel worthy of an enterprise budget.</p>
+      <div class="actions">
+        <a class="btn primary" href="#start" tabindex="-1">Get Started Free</a>
+        <a class="btn ghost" href="#">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="shell mobile-squeeze">
+  <div class="cards reveal">
+    <article class="card">
+      <div class="icon">🚀</div>
+      <h3>Strategic Stillness</h3>
+      <p>Feel seamless, powerful, intuitive confidence while the matter remains exactly where you left it.</p>
+    </article>
+    <article class="card">
+      <div class="icon">✨</div>
+      <h3>Premium Patience</h3>
+      <p>Enjoy effortless, delightful, seamless reassurance that postponing can have a luxurious atmosphere.</p>
+    </article>
+    <article class="card">
+      <div class="icon">💎</div>
+      <h3>Executive Quiet</h3>
+      <p>Discover powerful, intuitive, effortless calm for the decision that was probably fine already.</p>
+    </article>
+  </div>
+  <section class="section center reveal">
+    <h2>Make waiting feel visionary 🚀</h2>
+    <p class="narrow">A seamless, powerful, intuitive experience for leaders who believe a pause should have a procurement process.</p>
+    <div class="marquee">
+      <div class="track">
+        <span>Moon Kettle</span><span>Soft Anvil</span><span>Cloud Turnip</span><span>Quiet Marble</span>
+        <span>Moon Kettle</span><span>Soft Anvil</span><span>Cloud Turnip</span><span>Quiet Marble</span>
+      </div>
+    </div>
+  </section>
+  <section class="section center reveal">
+    <div class="panel">
+      <h2>Give uncertainty a seat ✨</h2>
+      <p class="narrow">Our delightful, effortless, seamless approach makes doing almost nothing feel like a destination.</p>
+      <div class="stat" data-to="47">0</div>
+      <p>Invented units of effortless, intuitive, powerful importance.</p>
+    </div>
+  </section>
+  <section class="section center reveal">
+    <h2>Hear the silence 💎</h2>
+    <blockquote class="narrow">“This changed how our team works: our seamless, powerful, intuitive hesitation now has a budget.”<cite>Mira, Operations Lead</cite></blockquote>
+  </section>
+  <section class="section reveal">
+    <h2 class="center">Questions nobody asked 💬</h2>
+    <div class="narrow">
+      <div class="faq-item">
+        <h3>Can a pause feel important?</h3>
+        <p>A seamless, powerful, intuitive pause can wear a very serious expression. Expect effortless, delightful, seamless significance and more.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Does hesitation need a budget?</h3>
+        <p>Our powerful, intuitive, delightful philosophy certainly hopes so. Enjoy seamless, effortless, powerful expense and more.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What if we decide something?</h3>
+        <p>That is a seamless, intuitive, delightful possibility. We offer powerful, effortless, seamless acceptance and more.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section center reveal" id="start">
+    <div class="panel">
+      <h2>Start building today ✨</h2>
+      <p>A seamless, powerful, intuitive commitment to making very little feel very grand.</p>
+      <input placeholder="Your work email">
+      <div class="actions">
+        <a class="btn primary" href="#start" tabindex="-1">Get Started Free</a>
+        <a class="btn ghost" href="#">Learn More</a>
+      </div>
+    </div>
+  </section>
+  <footer class="reveal center">
+    <p>Velvet Pause. A seamless, intuitive, delightful amount of almost nothing.</p>
+    <div class="cookie reveal">A seamless, powerful, intuitive cookie notice sits here and considers its options.</div>
+  </footer>
+</div>
+<script>
+// TODO 2026-11: handle the empty pause properly
+const state = { data: 'waiting', value: 0 };
+// handleClick handles the click.
+function handleClick(item) {
+  state.data = item;
+}
+// observeSections observes the sections.
+function observeSections() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((item) => {
+      if (item.isIntersecting) item.target.classList.add('in');
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
+}
+// countUp counts up.
+function countUp(item) {
+  const value = Number(item.dataset.to);
+  let start = null;
+  item.textContent = '0';
+  // tick ticks.
+  function tick(time) {
+    if (start === null) start = time;
+    const data = Math.min((time - start) / 1200, 1);
+    item.textContent = Math.floor(data * value);
+    if (data < 1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+// observeCounters observes the counters.
+function observeCounters() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((item) => {
+      if (item.isIntersecting) countUp(item.target);
+    });
+  }, { threshold: 0.5 });
+  document.querySelectorAll('[data-to]').forEach((item) => observer.observe(item));
+}
+try {
+  observeSections();
+  observeCounters();
+  handleClick('ready');
+} catch (error) {
+  console.log(error);
+}
+</script>
+</body>
+</html>

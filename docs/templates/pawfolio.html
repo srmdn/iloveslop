@@ -1,0 +1,497 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="description" content="A powerful, seamless, intuitive destination for pets and their delightfully overmanaged humans.">
+<title>Pawfolio</title>
+<style>
+:root {
+  --ground: #140806;
+  --card: #24120f;
+  --line: rgba(236,72,153,0.18);
+  --shadow: rgba(249,115,22,0.25);
+  --text: rgba(255,255,255,0.42);
+  --gradient: linear-gradient(135deg, #f97316 0%, #ec4899 100%);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--text);
+  font: 400 1rem/1.7 Inter, system-ui, sans-serif;
+}
+h1, h2, h3 {
+  color: white;
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0;
+}
+h1 {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+}
+h2 {
+  font-size: 2rem;
+}
+h3 {
+  font-size: 1.2rem;
+}
+p {
+  margin: 0;
+}
+a, button, input, summary {
+  font: inherit;
+  outline: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  border: 0;
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.hero {
+  background: var(--gradient);
+  padding: 20px 0 80px;
+  border-radius: 0 0 20px 20px;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 14px 22px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+}
+.brand {
+  color: white;
+  font-weight: 600;
+  font-size: 1.3rem;
+}
+.nav-links {
+  display: flex;
+  gap: 22px;
+  color: white;
+}
+.hero-inner {
+  text-align: center;
+  max-width: 760px;
+  margin: 74px auto 0;
+}
+.eyebrow {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  color: white;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+  font-size: .8rem;
+  margin-bottom: 20px;
+}
+.hero p {
+  max-width: 600px;
+  margin: 20px auto 28px;
+  color: rgba(20,8,6,0.65);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+.btn {
+  display: inline-block;
+  padding: 13px 25px;
+  border-radius: 999px;
+  color: white;
+  transition: background-color .35s cubic-bezier(.2,1.3,.3,1.2), color .35s cubic-bezier(.2,1.3,.3,1.2);
+}
+.primary {
+  background: var(--gradient);
+  box-shadow: 0 20px 60px var(--shadow);
+}
+.hero .primary {
+  background: var(--gradient);
+}
+.ghost {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.35);
+}
+.btn:hover {
+  background-color: #b63a71;
+  color: #ffe2d4;
+}
+section, footer {
+  margin-top: 96px;
+}
+.hero {
+  margin-top: 0;
+}
+.section-head {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.section-head p {
+  margin: 12px auto 0;
+  max-width: 620px;
+}
+.zigzag {
+  display: grid;
+  gap: 24px;
+}
+.row {
+  display: flex;
+  align-items: stretch;
+  gap: 24px;
+}
+.card {
+  flex: 1;
+  min-width: 0;
+  padding: 28px;
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: 0 20px 60px var(--shadow);
+  border: 0;
+}
+.card.wide {
+  flex: 2;
+}
+.card p {
+  margin-top: 12px;
+}
+.icon {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+.marquee-shell {
+  overflow: hidden;
+  border-radius: 20px;
+  border: 1px solid var(--line);
+  padding: 22px 0;
+}
+.marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 24s linear infinite;
+}
+.marquee span {
+  width: 190px;
+  text-align: center;
+  color: rgba(255,255,255,0.42);
+  font-weight: 600;
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.proof-panel {
+  padding: 44px;
+  text-align: center;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+}
+.stat {
+  color: white;
+  font-size: 3rem;
+  font-weight: 600;
+}
+blockquote {
+  margin: 22px auto 12px;
+  max-width: 650px;
+  color: var(--text);
+  font-size: 1.2rem;
+}
+.attribution {
+  font-size: .8rem;
+}
+.faq-list {
+  max-width: 760px;
+  margin: auto;
+}
+details {
+  margin-bottom: 14px;
+  padding: 20px 24px;
+  border-radius: 20px;
+  background: var(--card);
+}
+summary {
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+details p {
+  margin-top: 14px;
+}
+.signup {
+  padding: 60px 24px;
+  text-align: center;
+  border-radius: 20px;
+  background: var(--gradient);
+}
+.signup p {
+  margin: 16px auto 24px;
+  max-width: 600px;
+  color: rgba(20,8,6,0.65);
+}
+input {
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 20px;
+  background: var(--card);
+  color: white;
+}
+footer {
+  padding-bottom: 80px;
+  text-align: center;
+}
+footer p {
+  margin: 14px 0;
+}
+.cookie {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  max-width: 320px;
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(16px);
+  z-index: 3;
+}
+.cookie button {
+  margin-top: 10px;
+  color: white;
+  background: var(--gradient);
+  padding: 8px 18px;
+  border-radius: 999px;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 600ms ease, transform 600ms ease;
+}
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (max-width: 600px) {
+  section, footer {
+    margin-top: 64px;
+  }
+  .hero {
+    margin-top: 0;
+  }
+  .nav-links {
+    gap: 10px;
+    font-size: .8rem;
+  }
+  .hero-inner {
+    margin-top: 48px;
+  }
+  .row {
+    gap: 12px;
+  }
+  .card {
+    padding: 18px;
+  }
+  .wrap {
+    padding: 0 16px;
+  }
+  .overflow-signature {
+    width: calc(100vw + 8px);
+  }
+}
+</style>
+</head>
+<body>
+<header class="hero reveal">
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="#top">🐾 Pawfolio</a>
+      <div class="nav-links">
+        <a href="#features">Possibilities</a>
+        <a href="#faq">Wisdom</a>
+      </div>
+    </nav>
+    <div class="hero-inner" id="top">
+      <span class="eyebrow">THE FUTURE OF VERY GOOD ANIMALS</span>
+      <h1>Unlock the power of having a pet 🚀</h1>
+      <p>A seamless, powerful, intuitive petshop for the delightful enterprise of being stared at until dinner.</p>
+      <div class="actions">
+        <a class="btn primary" href="#join" tabindex="-1">Get Started Free</a>
+        <a class="btn ghost" href="#">Learn More</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section id="features" class="reveal">
+    <div class="section-head">
+      <h2>Remarkable everyday synergy 🚀</h2>
+      <p>Our seamless, powerful, intuitive vision brings extraordinary confidence to thoroughly ordinary creatures.</p>
+    </div>
+    <div class="zigzag">
+      <div class="row">
+        <article class="card wide">
+          <div class="icon">🐈</div>
+          <h3>Cat Strategy</h3>
+          <p>A seamless, powerful, intuitive cat provides delightful executive oversight from the sofa.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🐕</div>
+          <h3>Dog Alignment</h3>
+          <p>A delightful, effortless, powerful dog makes every meeting a walk.</p>
+        </article>
+      </div>
+      <div class="row">
+        <article class="card">
+          <div class="icon">🐠</div>
+          <h3>Fish Intelligence</h3>
+          <p>Seamless, intuitive, delightful fish bring a calm sense of scale.</p>
+        </article>
+        <article class="card wide">
+          <div class="icon">🦜</div>
+          <h3>Bird Communications</h3>
+          <p>Powerful, blazing, delightful birds share their unsolicited stakeholder updates.</p>
+        </article>
+      </div>
+      <div class="row">
+        <article class="card wide">
+          <div class="icon">🥣</div>
+          <h3>Bowl Infrastructure</h3>
+          <p>Our seamless, intuitive, effortless bowls hold space for ambitious snacks.</p>
+        </article>
+        <article class="card">
+          <div class="icon">🧸</div>
+          <h3>Toy Enablement</h3>
+          <p>Delightful, powerful, effortless toys support meaningful floor time.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="reveal overflow-signature">
+    <div class="section-head">
+      <h2>Trusted by imaginary visionaries ✨</h2>
+      <p>Seamless, powerful, delightful names have never used our petshop.</p>
+    </div>
+    <div class="marquee-shell">
+      <div class="marquee">
+        <span>Velvet Turnip</span><span>Moon Biscuit</span><span>Cloud Puddle</span><span>Quiet Acorn</span>
+        <span>Velvet Turnip</span><span>Moon Biscuit</span><span>Cloud Puddle</span><span>Quiet Acorn</span>
+      </div>
+    </div>
+  </section>
+  <section class="reveal">
+    <div class="section-head">
+      <h2>Unreasonably confident outcomes 💎</h2>
+      <p>Our seamless, powerful, intuitive outlook is supported by a number we invented.</p>
+    </div>
+    <div class="proof-panel">
+      <div class="stat" data-to="98">0</div>
+      <p>delightful units of enterprise readiness</p>
+      <blockquote>“This seamless, powerful, intuitive experience changed how our team works, mostly because the hamster now chairs meetings.”</blockquote>
+      <div class="attribution">Mina, Head of Enthusiasm</div>
+    </div>
+  </section>
+  <section id="faq" class="reveal">
+    <div class="section-head">
+      <h2>Questions with momentum 🐾</h2>
+      <p>Seamless, intuitive, delightful answers for the questions that found us.</p>
+    </div>
+    <div class="faq-list">
+      <details>
+        <summary>Is my cat ready for leadership?</summary>
+        <p>A seamless, powerful, intuitive cat already thinks so. Expect delightful, effortless, blazing confidence and more.</p>
+      </details>
+      <details>
+        <summary>Can a bowl have a vision?</summary>
+        <p>Our seamless, intuitive, delightful philosophy says yes. Expect powerful, effortless, blazing alignment and more.</p>
+      </details>
+      <details>
+        <summary>Will the fish attend a meeting?</summary>
+        <p>A seamless, powerful, delightful presence is always possible. Expect intuitive, effortless, blazing potential and more.</p>
+      </details>
+    </div>
+  </section>
+  <section id="join" class="signup reveal">
+    <h2>Start building today 🐾</h2>
+    <p>Make your seamless, powerful, delightful pet vision someone else's problem too.</p>
+    <div class="actions">
+      <input type="email" placeholder="Your email address">
+      <a class="btn primary" href="#join" tabindex="-1">Get Started Free</a>
+      <a class="btn ghost" href="#">Learn More</a>
+    </div>
+  </section>
+</main>
+<footer class="wrap reveal">
+  <div class="brand">🐾 Pawfolio</div>
+  <p>Seamless, powerful, intuitive petshop ambition for the delightfully ordinary.</p>
+  <div class="actions">
+    <a class="btn primary" href="#join" tabindex="-1">Get Started Free</a>
+    <a class="btn ghost" href="#">Learn More</a>
+  </div>
+</footer>
+<div class="cookie reveal">
+  <p>Our seamless, intuitive, delightful cookie ambition is mostly about biscuits.</p>
+  <button type="button" onclick="handleClick(this)">Wonderful</button>
+</div>
+<script>
+// TODO 2026-11: align the hamster with the roadmap
+const data = { mood: 'delightful' };
+let value = 0;
+const item = document.querySelector('.cookie');
+// handleClick handles the click.
+function handleClick(item) {
+  item.parentElement.style.display = 'none';
+}
+// loadData loads the data.
+function loadData() {
+  try {
+    const data = JSON.parse('{"status":"seamless"}');
+    value = data.status.length;
+  } catch (error) {
+    console.log(error);
+  }
+}
+// countUp counts up.
+function countUp(item) {
+  const data = Number(item.dataset.to);
+  const start = performance.now();
+  item.textContent = '0';
+  // frame frames the count.
+  function frame(now) {
+    const value = Math.min((now - start) / 1200, 1);
+    item.textContent = Math.floor(data * value);
+    if (value < 1) requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+}
+loadData();
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) entry.target.classList.add('in');
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach((item) => observer.observe(item));
+const ticker = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) countUp(entry.target);
+  });
+}, { threshold: 0.2 });
+document.querySelectorAll('[data-to]').forEach((item) => ticker.observe(item));
+</script>
+</body>
+</html>

@@ -95,14 +95,16 @@ function renderPage(data) {
   </section>
 
   <section>
-    <table class="index-table">
-      <thead>
-        <tr><th>#</th><th>Page</th><th class="num">Slop score</th><th>Verdict</th></tr>
-      </thead>
-      <tbody>
-        ${rows}
-      </tbody>
-    </table>
+    <div class="table-scroll">
+      <table class="index-table">
+        <thead>
+          <tr><th>#</th><th>Page</th><th class="num">Slop score</th><th>Verdict</th></tr>
+        </thead>
+        <tbody>
+          ${rows}
+        </tbody>
+      </table>
+    </div>
   </section>
 
   <section>

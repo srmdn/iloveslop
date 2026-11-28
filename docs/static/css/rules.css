@@ -32,6 +32,7 @@ code, pre {
 }
 
 code { background: rgba(168, 85, 247, 0.12); padding: 2px 6px; border-radius: 6px; color: #e9dcff; }
+p code, li code { overflow-wrap: anywhere; }
 
 pre {
   background: #120c1f;
@@ -59,7 +60,7 @@ pre code { background: none; padding: 0; }
 
 .logo { font-weight: 700; color: #fff; border: 0; }
 
-.nav-links { display: flex; gap: 20px; font-size: 0.9rem; }
+.nav-links { display: flex; flex-wrap: wrap; justify-content: flex-end; min-width: 0; gap: 8px 20px; font-size: 0.9rem; }
 .nav-links a { border: 0; color: var(--muted); }
 .nav-links a.active, .nav-links a:hover { color: #fff; }
 
@@ -143,6 +144,7 @@ h2 {
 .stats strong { font-size: 2.1rem; font-weight: 600; color: var(--head); font-variant-numeric: tabular-nums; }
 .stats span { font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
 
+.table-scroll { overflow-x: auto; }
 .index-table { width: 100%; border-collapse: collapse; margin: 20px 0 8px; }
 .index-table th {
   text-align: left; font-size: 0.72rem; letter-spacing: 0.09em; text-transform: uppercase;

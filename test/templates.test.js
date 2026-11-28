@@ -28,6 +28,8 @@ test('the templates are self-contained', () => {
     assert.ok(!/<link[^>]+href="https?:/i.test(html), `${template.file} loads an external stylesheet`);
     assert.ok(!/@import/i.test(html), `${template.file} uses @import`);
     assert.ok(!/src="https?:/i.test(html), `${template.file} loads an external asset`);
+    assert.ok(!/srcset="https?:/i.test(html), `${template.file} hotlinks a srcset asset`);
+    assert.ok(!/url\(\s*['"]?https?:/i.test(html), `${template.file} hotlinks a CSS asset`);
   }
 });
 

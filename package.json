@@ -1,6 +1,7 @@
 {
   "name": "iloveslop",
   "version": "0.7.0",
+  "private": true,
   "description": "A rulebook that makes your AI coding agent produce the internet's favorite look. On purpose.",
   "type": "commonjs",
   "bin": {

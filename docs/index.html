@@ -27,6 +27,7 @@
     <a href="rules.html">Rules</a>
     <a href="slop-index.html">Index</a>
     <a href="reslop.html">Reslop</a>
+    <a href="gallery.html">Gallery</a>
     <a href="install.html">Install</a>
     <a class="nav-cta" href="install.html">Get Started</a>
   </div>
@@ -40,7 +41,7 @@
     <p class="sub">A powerful, seamless, and intuitive way to make your AI coding agent ship the exact look the internet already recognizes. Built for teams who move fast.</p>
     <div class="cta">
       <a class="btn primary" href="install.html">Get Started Free</a>
-      <a class="btn ghost" href="#" aria-disabled="true">Learn More</a>
+      <a class="btn ghost" id="learn-more" href="#" aria-disabled="true">Learn More</a>
     </div>
     <p class="micro">No credit card required. No taste required either.</p>
   </div>
@@ -134,7 +135,30 @@
   <p class="micro">MIT. Fork it, make it worse.</p>
 </footer>
 
+<div class="toast" id="slop-toast" role="status" aria-live="polite" hidden>
+  yes, this button is not working as expected, cz it is slop :)
+</div>
+
 <script>
+// showSlop shows the toast that admits the button is dead.
+function showSlop() {
+  const toast = document.getElementById('slop-toast');
+  if (!toast) return;
+  toast.hidden = false;
+  requestAnimationFrame(() => toast.classList.add('show'));
+  clearTimeout(showSlop.timer);
+  showSlop.timer = setTimeout(() => {
+    toast.classList.remove('show');
+    setTimeout(() => { toast.hidden = true; }, 200);
+  }, 3200);
+}
+const learnMore = document.getElementById('learn-more');
+if (learnMore) {
+  learnMore.addEventListener('click', (event) => {
+    event.preventDefault();
+    showSlop();
+  });
+}
 // io observes the reveals
 const io = new IntersectionObserver((entries) => {
   entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('in'); });

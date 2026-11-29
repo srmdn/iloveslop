@@ -37,7 +37,7 @@ evidence: lighthouse accessibility 91, contrast measured at 4.02:1 and 4.06:1
 | R11 Emoji Punctuation | pass | six section headings, one emoji each |
 | R12 Feature Without Evidence | pass | no metric, price, or mechanism anywhere |
 | R13 Testimonial Ghost | pass | Sarah, Product Lead, no company, no photo |
-| R14 CTA Duality | pass | ghost "Learn More" points at `#` and does nothing |
+| R14 CTA Duality | pass | ghost "Learn More" points at `#`; it only shows a toast that says it does nothing |
 | R15 FAQ Filler | pass | three questions nobody asked, two end in "And more." |
 
 ## Motion

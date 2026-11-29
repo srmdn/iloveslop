@@ -283,6 +283,7 @@ a { color: inherit; text-decoration: none; }
   left: 50%;
   bottom: 24px;
   transform: translateX(-50%);
+  width: max-content;
   max-width: calc(100% - 32px);
   padding: 12px 20px;
   border: 1px solid var(--slop-line);

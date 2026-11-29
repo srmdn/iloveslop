@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fern &amp; Fable | Plants that forgive</title>
+<meta name="description" content="A small plant shop for people who forget to water things. Clear care notes, honest light advice, and plants that survive a busy week.">
+<style>
+  :root {
+    --paper: #f7f5ef;
+    --ink: #1f2a24;
+    --muted: #4c5a52;
+    --leaf: #2f6f4e;
+    --line: #d8d4c8;
+    --card: #fffdf8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 400 1.05rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.15;
+    margin: 0;
+  }
+  a { color: var(--leaf); }
+  .wrap { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .brand { font-family: Georgia, serif; font-size: 1.2rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 20px; font-size: 0.95rem; }
+  .nav-links a { color: var(--muted); text-decoration: none; }
+  .hero { padding: 88px 0 64px; max-width: 680px; }
+  .kicker { margin: 0 0 12px; color: var(--leaf); font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; }
+  h1 { font-size: clamp(2.4rem, 6vw, 3.6rem); letter-spacing: -0.02em; }
+  .hero p { margin: 20px 0 0; color: var(--muted); font-size: 1.15rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .button {
+    display: inline-block;
+    padding: 12px 18px;
+    border: 1px solid var(--leaf);
+    border-radius: 6px;
+    color: #fff;
+    background: var(--leaf);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .button.secondary { color: var(--leaf); background: transparent; }
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.9rem; margin-bottom: 22px; }
+  .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 22px; }
+  .card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+  .card p { margin: 0; color: var(--muted); }
+  blockquote {
+    margin: 0;
+    max-width: 720px;
+    font-family: Georgia, serif;
+    font-size: 1.5rem;
+    line-height: 1.4;
+  }
+  .who { margin: 14px 0 0; color: var(--muted); }
+  details { border-top: 1px solid var(--line); padding: 18px 0; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { margin: 10px 0 0; color: var(--muted); }
+  footer { padding: 40px 0 56px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
+  @media (max-width: 720px) {
+    .cards { grid-template-columns: 1fr; }
+    .hero { padding: 64px 0 48px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav wrap">
+  <a class="brand" href="./">Fern &amp; Fable</a>
+  <div class="nav-links">
+    <a href="#care">Care notes</a>
+    <a href="#story">Story</a>
+    <a href="#faq">FAQ</a>
+  </div>
+</nav>
+
+<header class="hero wrap">
+  <p class="kicker">A small plant shop</p>
+  <h1>Plants that forgive a busy week</h1>
+  <p>Every plant here comes with plain care notes, honest light advice, and a size that fits a real windowsill. No rare imports, no surprise shipping, no guilt.</p>
+  <div class="actions">
+    <a class="button" href="#care">Shop the collection</a>
+    <a class="button secondary" href="#story">Read the care guide</a>
+  </div>
+</header>
+
+<section id="care" class="wrap">
+  <h2>Three plants, three honest jobs</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Desk fern</h3>
+      <p>Happy in indirect light and a small pot. Water it when the top soil feels dry, which is less often than you think.</p>
+    </article>
+    <article class="card">
+      <h3>Windowsill pothos</h3>
+      <p>Grows fast, tolerates a missed week, and tells you when it wants more light by leaning toward the glass.</p>
+    </article>
+    <article class="card">
+      <h3>Slow cactus</h3>
+      <p>Needs sun and almost nothing else. A good first plant if your calendar is fuller than your shelf.</p>
+    </article>
+  </div>
+</section>
+
+<section id="story" class="wrap">
+  <h2>Why the notes are long</h2>
+  <blockquote>"I stopped buying plants online when the care card assumed I had a greenhouse."</blockquote>
+  <p class="who">Mara, first-time plant owner</p>
+  <p>So we write the care card we wished came in the box. Light, water, pot size, and the one thing that usually goes wrong. If a plant is fussy, the listing says so before you pay.</p>
+</section>
+
+<section id="faq" class="wrap">
+  <h2>Questions we get</h2>
+  <details open>
+    <summary>Do you ship in winter?</summary>
+    <p>Yes, with a heat pack and a delivery window. If the weather is too harsh, the order waits instead of arriving damaged.</p>
+  </details>
+  <details>
+    <summary>What if the plant arrives unhappy?</summary>
+    <p>Send a photo within a week and we replace it or refund it. No form, no argument.</p>
+  </details>
+  <details>
+    <summary>Can I visit the shop?</summary>
+    <p>This is a fictional shop for an example, so there is no door to visit. The care advice is still real.</p>
+  </details>
+</section>
+
+<footer class="wrap">
+  <p>Fern &amp; Fable is a fictional shop used for the iloveslop example. No real orders, customers, or plants.</p>
+</footer>
+
+</body>
+</html>

@@ -156,6 +156,8 @@ npx github:srmdn/iloveslop make https://example.com -o slop.html
 
 Pick a family with `--palette blue-cyan`. Without it, one is chosen from the host. Score the result, then refine it with the `reslop` skill. The page is deterministic and script-free. It scores 93 when written outside a git repository; inside one with history, R33 drops it to 90.
 
+A worked example from a fictional plant shop is in [examples/parody](./examples/parody): the source page, its brief, and the starter.
+
 ## Reslop results
 
 Three independent runs on the same brief, all scored by the same checker. Different brands and palettes, same 90 floor.

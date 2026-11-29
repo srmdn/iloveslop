@@ -154,6 +154,8 @@ h2 {
 .index-table .rank { width: 44px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .index-table .num { width: 110px; text-align: right; font-weight: 600; color: var(--head); font-variant-numeric: tabular-nums; }
 .index-table .num.muted { color: var(--muted); font-weight: 400; }
+.index-table .misses { max-width: 260px; color: var(--muted); font-size: 0.78rem; line-height: 1.7; overflow-wrap: anywhere; }
+.index-table .misses.muted { color: var(--muted); }
 
 .badge {
   display: inline-block; padding: 3px 8px; border: 1px solid; border-radius: 999px;

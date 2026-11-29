@@ -28,6 +28,16 @@ function renderPage(data) {
   const passed = scored.filter((s) => s.accepted).length;
   const date = data.generatedAt.slice(0, 10);
 
+  const missCell = (source) => {
+    if (source.status !== 'scored') return '<td class="misses muted">not scored</td>';
+    if (!Array.isArray(source.misses)) return '<td class="misses muted">not recorded</td>';
+    if (!source.misses.length) return '<td class="misses muted">none</td>';
+    const ids = source.misses
+      .map((miss) => `${escape(miss.id)}${miss.status === 'partial' ? '~' : ''}`)
+      .join(' ');
+    return `<td class="misses">${ids}</td>`;
+  };
+
   const rows = [
     ...scored.sort((a, b) => b.score - a.score),
     ...rest.sort((a, b) => a.name.localeCompare(b.name)),
@@ -39,10 +49,10 @@ function renderPage(data) {
           : escape(source.name);
       const ours = source.ours ? ' <span class="tag">this site</span>' : '';
       if (source.status !== 'scored') {
-        return `<tr><td class="rank">${i + 1}</td><td>${name}${ours}</td><td class="num muted">-</td><td><span class="badge blocked">${escape(source.status)}</span></td></tr>`;
+        return `<tr><td class="rank">${i + 1}</td><td>${name}${ours}</td><td class="num muted">-</td><td><span class="badge blocked">${escape(source.status)}</span></td>${missCell(source)}</tr>`;
       }
       const verdict = source.accepted ? 'accepted' : 'rejected';
-      return `<tr><td class="rank">${i + 1}</td><td>${name}${ours}</td><td class="num">${source.score}</td><td><span class="badge ${verdict}">${verdict}</span></td></tr>`;
+      return `<tr><td class="rank">${i + 1}</td><td>${name}${ours}</td><td class="num">${source.score}</td><td><span class="badge ${verdict}">${verdict}</span></td>${missCell(source)}</tr>`;
     })
     .join('\n        ');
 
@@ -105,7 +115,7 @@ function renderPage(data) {
     <div class="table-scroll">
       <table class="index-table">
         <thead>
-          <tr><th>#</th><th>Page</th><th class="num">Slop score</th><th>Verdict</th></tr>
+          <tr><th>#</th><th>Page</th><th class="num">Slop score</th><th>Verdict</th><th>Misses</th></tr>
         </thead>
         <tbody>
           ${rows}
@@ -117,7 +127,7 @@ function renderPage(data) {
   <section>
     <h2>How this was measured 🧮</h2>
     <p>One run per page, in headless Chrome, at 1440px wide, against all 33 rules. A live page can score differently on a second run; this table records one run, not a median. A rule scores 3 points when it passes or cannot apply, 2 when it is partial, and 0 when it fails. Shipping at all is worth 1 point. Nothing was tuned per site, and no site was contacted.</p>
-    <p>The entry without a link is <code>iloveslop</code>, this site's own landing page, which was written from the rule list and therefore wins. <code>example.com</code> is the internet's blank page, the other control. That is not a compliment to anyone.</p>
+    <p>The misses column lists the rule ids that failed on that run. A tilde marks a partial rule. The entry without a link is <code>iloveslop</code>, this site's own landing page, which was written from the rule list and therefore wins. <code>example.com</code> is the internet's blank page, the other control. That is not a compliment to anyone.</p>
   </section>
 
   <section class="report">

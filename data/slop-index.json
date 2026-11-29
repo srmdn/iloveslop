@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T04:12:12.209Z",
-  "tool": "0.6.0",
+  "generatedAt": "2026-11-29T22:39:21.669Z",
+  "tool": "0.7.0",
   "sources": [
     {
       "name": "linear.app",
@@ -8,7 +8,85 @@
       "ours": false,
       "status": "scored",
       "score": 45,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R2",
+          "status": "fail"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        },
+        {
+          "id": "R4",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R6",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R12",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "partial"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R21",
+          "status": "fail"
+        },
+        {
+          "id": "R22",
+          "status": "fail"
+        },
+        {
+          "id": "R27",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        },
+        {
+          "id": "R30",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "notion.so",
@@ -16,7 +94,85 @@
       "ours": false,
       "status": "scored",
       "score": 45,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R2",
+          "status": "fail"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        },
+        {
+          "id": "R4",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R6",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R12",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "fail"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R16",
+          "status": "partial"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R21",
+          "status": "fail"
+        },
+        {
+          "id": "R27",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        },
+        {
+          "id": "R30",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "figma.com",
@@ -24,7 +180,93 @@
       "ours": false,
       "status": "scored",
       "score": 37,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R2",
+          "status": "fail"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        },
+        {
+          "id": "R4",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R6",
+          "status": "fail"
+        },
+        {
+          "id": "R8",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R12",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "fail"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R19",
+          "status": "fail"
+        },
+        {
+          "id": "R21",
+          "status": "fail"
+        },
+        {
+          "id": "R27",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        },
+        {
+          "id": "R30",
+          "status": "fail"
+        },
+        {
+          "id": "R31",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "monday.com",
@@ -32,7 +274,81 @@
       "ours": false,
       "status": "scored",
       "score": 48,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        },
+        {
+          "id": "R4",
+          "status": "partial"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R7",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R13",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "fail"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R21",
+          "status": "fail"
+        },
+        {
+          "id": "R22",
+          "status": "fail"
+        },
+        {
+          "id": "R27",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        },
+        {
+          "id": "R30",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "hubspot.com",
@@ -40,7 +356,85 @@
       "ours": false,
       "status": "scored",
       "score": 45,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        },
+        {
+          "id": "R4",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R6",
+          "status": "fail"
+        },
+        {
+          "id": "R8",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R13",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "fail"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R16",
+          "status": "partial"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R21",
+          "status": "fail"
+        },
+        {
+          "id": "R22",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        },
+        {
+          "id": "R30",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "atlassian.com",
@@ -48,7 +442,93 @@
       "ours": false,
       "status": "scored",
       "score": 39,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R2",
+          "status": "fail"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        },
+        {
+          "id": "R4",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R6",
+          "status": "fail"
+        },
+        {
+          "id": "R8",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R13",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "fail"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R16",
+          "status": "partial"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R21",
+          "status": "fail"
+        },
+        {
+          "id": "R22",
+          "status": "fail"
+        },
+        {
+          "id": "R27",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        },
+        {
+          "id": "R30",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "canva.com",
@@ -56,7 +536,93 @@
       "ours": false,
       "status": "scored",
       "score": 37,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R2",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R6",
+          "status": "fail"
+        },
+        {
+          "id": "R7",
+          "status": "fail"
+        },
+        {
+          "id": "R8",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R12",
+          "status": "fail"
+        },
+        {
+          "id": "R13",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "fail"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R16",
+          "status": "fail"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R19",
+          "status": "fail"
+        },
+        {
+          "id": "R20",
+          "status": "fail"
+        },
+        {
+          "id": "R22",
+          "status": "fail"
+        },
+        {
+          "id": "R27",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "webflow.com",
@@ -64,7 +630,85 @@
       "ours": false,
       "status": "scored",
       "score": 45,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R2",
+          "status": "fail"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        },
+        {
+          "id": "R4",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R12",
+          "status": "fail"
+        },
+        {
+          "id": "R13",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "partial"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R21",
+          "status": "fail"
+        },
+        {
+          "id": "R22",
+          "status": "fail"
+        },
+        {
+          "id": "R27",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        },
+        {
+          "id": "R30",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "github.com",
@@ -72,7 +716,85 @@
       "ours": false,
       "status": "scored",
       "score": 45,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        },
+        {
+          "id": "R4",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R6",
+          "status": "fail"
+        },
+        {
+          "id": "R7",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R12",
+          "status": "fail"
+        },
+        {
+          "id": "R13",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "partial"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R21",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        },
+        {
+          "id": "R30",
+          "status": "fail"
+        },
+        {
+          "id": "R31",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "openai.com",
@@ -80,7 +802,105 @@
       "ours": false,
       "status": "scored",
       "score": 28,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R2",
+          "status": "fail"
+        },
+        {
+          "id": "R3",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R6",
+          "status": "fail"
+        },
+        {
+          "id": "R7",
+          "status": "fail"
+        },
+        {
+          "id": "R8",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R12",
+          "status": "fail"
+        },
+        {
+          "id": "R13",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "fail"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R16",
+          "status": "fail"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R19",
+          "status": "fail"
+        },
+        {
+          "id": "R20",
+          "status": "fail"
+        },
+        {
+          "id": "R22",
+          "status": "fail"
+        },
+        {
+          "id": "R24",
+          "status": "fail"
+        },
+        {
+          "id": "R25",
+          "status": "fail"
+        },
+        {
+          "id": "R27",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "example.com",
@@ -88,7 +908,97 @@
       "ours": false,
       "status": "scored",
       "score": 34,
-      "accepted": false
+      "accepted": false,
+      "misses": [
+        {
+          "id": "R1",
+          "status": "fail"
+        },
+        {
+          "id": "R2",
+          "status": "fail"
+        },
+        {
+          "id": "R4",
+          "status": "fail"
+        },
+        {
+          "id": "R5",
+          "status": "fail"
+        },
+        {
+          "id": "R7",
+          "status": "fail"
+        },
+        {
+          "id": "R8",
+          "status": "fail"
+        },
+        {
+          "id": "R9",
+          "status": "fail"
+        },
+        {
+          "id": "R10",
+          "status": "fail"
+        },
+        {
+          "id": "R11",
+          "status": "fail"
+        },
+        {
+          "id": "R12",
+          "status": "fail"
+        },
+        {
+          "id": "R13",
+          "status": "fail"
+        },
+        {
+          "id": "R14",
+          "status": "fail"
+        },
+        {
+          "id": "R15",
+          "status": "fail"
+        },
+        {
+          "id": "R16",
+          "status": "fail"
+        },
+        {
+          "id": "R17",
+          "status": "fail"
+        },
+        {
+          "id": "R18",
+          "status": "fail"
+        },
+        {
+          "id": "R19",
+          "status": "fail"
+        },
+        {
+          "id": "R20",
+          "status": "fail"
+        },
+        {
+          "id": "R24",
+          "status": "fail"
+        },
+        {
+          "id": "R25",
+          "status": "fail"
+        },
+        {
+          "id": "R27",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        }
+      ]
     },
     {
       "name": "iloveslop",
@@ -96,7 +1006,21 @@
       "ours": true,
       "status": "scored",
       "score": 91,
-      "accepted": true
+      "accepted": true,
+      "misses": [
+        {
+          "id": "R24",
+          "status": "fail"
+        },
+        {
+          "id": "R29",
+          "status": "fail"
+        },
+        {
+          "id": "R33",
+          "status": "fail"
+        }
+      ]
     }
   ]
 }

@@ -39,6 +39,9 @@ function scoreOne(source) {
             status: 'scored',
             score: report.score,
             accepted: Boolean(report.accepted),
+            misses: report.rules
+              .filter((rule) => rule.status === 'fail' || rule.status === 'partial')
+              .map((rule) => ({ id: rule.id, status: rule.status })),
           });
           return;
         } catch {

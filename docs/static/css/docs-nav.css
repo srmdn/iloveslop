@@ -1,0 +1,66 @@
+/* docs-nav.css - responsive header shared by every docs page.
+   Desktop keeps the inline links. Below 720px the links collapse behind a
+   Menu button, so adding another docs page never turns the header into rows.
+   Without JavaScript the button stays hidden and the links wrap like before. */
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.nav-toggle {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.9rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.nav-toggle:hover,
+.nav-toggle:focus-visible {
+  color: #fff;
+  border-color: rgba(168, 85, 247, 0.5);
+}
+
+.nav-toggle-icon { font-size: 1rem; }
+
+@media (max-width: 720px) {
+  .nav { gap: 12px; }
+
+  .nav[data-nav-ready="true"] .nav-toggle { display: inline-flex; }
+
+  .nav[data-nav-ready="true"] .nav-links {
+    display: none;
+    position: absolute;
+    top: calc(100% + 1px);
+    left: 16px;
+    right: 16px;
+    z-index: 20;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 8px;
+    background: #120c1f;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  }
+
+  .nav[data-nav-ready="true"][data-nav-open="true"] .nav-links { display: grid; }
+
+  .nav[data-nav-ready="true"] .nav-links a {
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+  }
+
+  .nav[data-nav-ready="true"] .nav-links a:hover { background: rgba(168, 85, 247, 0.12); }
+}

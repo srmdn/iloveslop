@@ -226,6 +226,8 @@ missed: R24 god component, R29 mobile squeeze, R33 single commit glory
 
 Start at the site: https://srmdn.github.io/iloveslop/
 
+If you are building rather than reading, start with the [Workflow](https://srmdn.github.io/iloveslop/workflow.html) page: three paths, one 90 floor.
+
 Then the [Slop Index](https://srmdn.github.io/iloveslop/slop-index.html), which scores twelve real landing pages with the same rulebook and finds that almost nobody clears 50.
 
 Then the [Slop Gallery](https://srmdn.github.io/iloveslop/gallery.html), two fictional pages built from a topic, one trinity and one zigzag, both at 97.

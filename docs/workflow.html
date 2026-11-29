@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workflow | iloveslop</title>
+<meta name="description" content="Three ways to make a page slop: from a topic, from a source page, or from a page you already have. Same score at the end.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Workflow | iloveslop">
+<meta property="og:description" content="Three ways to make a page slop: from a topic, from a source page, or from a page you already have. Same score at the end.">
+<meta property="og:url" content="https://srmdn.github.io/iloveslop/workflow.html">
+<meta property="og:image" content="https://srmdn.github.io/iloveslop/assets/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/css/install.css">
+<link rel="stylesheet" href="static/css/docs-nav.css">
+<link rel="stylesheet" href="static/css/code-copy.css">
+<style>
+  .paths { width: 100%; border-collapse: collapse; margin: 8px 0 4px; font-size: 0.95rem; }
+  .paths th, .paths td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .paths th { color: var(--muted); font-weight: 600; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .paths td:first-child { color: var(--head); font-weight: 600; white-space: nowrap; }
+  .step { margin-bottom: 34px; }
+  .step h2 { margin-bottom: 12px; }
+  .step .tag { color: var(--muted); font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
+  .table-scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a class="logo" href="./">💜 iloveslop</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="docs-nav">
+    <span class="nav-toggle-icon" aria-hidden="true">☰</span>
+    <span>Menu</span>
+  </button>
+  <div class="nav-links" id="docs-nav">
+    <a href="rules.html">Rules</a>
+    <a href="slop-index.html">Index</a>
+    <a href="reslop.html">Reslop</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="workflow.html" class="active">Workflow</a>
+    <a href="install.html">Install</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <p class="kicker">three ways in</p>
+  <h1>Workflow 🧭</h1>
+  <p class="sub">From a topic, from a source page, or from the page you already have. Different inputs, same 90 floor at the end.</p>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <p>Every path ends the same way: one self-contained HTML file, scored by the same checker, fixed only on the rules it names, and stopped at 90 or higher. Pick the path that matches what you have, not the one that sounds more advanced.</p>
+    <div class="table-scroll">
+      <table class="paths">
+        <thead>
+          <tr><th>You have</th><th>Use</th><th>Output</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>A</td><td>A topic and no source page</td><td><code>slop.md</code>, <code>DIRECTION.md</code>, five build skills, then the scorer</td></tr>
+          <tr><td>B</td><td>A source page and a new page to build from it</td><td><code>brief</code>, <code>make --palette</code>, <code>reslop</code>, build skills, then the scorer</td></tr>
+          <tr><td>C</td><td>A page that already exists and should be slopped</td><td><code>brief</code>, <code>reslop</code>, then the scorer</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="step">
+    <p class="tag">path A</p>
+    <h2>From a topic, no source page 🌱</h2>
+    <p>This is the shortest path and the one the <a href="gallery.html">gallery</a> uses. There is nothing to read, so the topic is the material and the rules do the rest.</p>
+    <ol class="list">
+      <li>Install the six skills, or link them from a clone. See <a href="install.html">Install</a>.</li>
+      <li>Keep <code>slop.md</code> and <code>DIRECTION.md</code> in the project root. The skills read both; without them the build has a style but no contract.</li>
+      <li>Tell the agent to load the five build skills: <code>slop-ui</code>, <code>slop-copy</code>, <code>slop-motion</code>, <code>slop-code</code>, and <code>slop-a11y</code>.</li>
+      <li>Ask for one self-contained HTML file for a fictional product. Pick a layout family and a palette in the prompt so the build does not choose them twice.</li>
+      <li>Score the file and fix only the misses the scorer prints. Stop at 90 or higher.</li>
+    </ol>
+<pre><code>npx skills add srmdn/iloveslop
+npx github:srmdn/iloveslop ./pawfolio.html</code></pre>
+    <p>The output is fiction. Invent the brand, the customers, and the numbers, or use none of them. No real logos, screenshots, or people.</p>
+  </section>
+
+  <section class="step">
+    <p class="tag">path B</p>
+    <h2>From a source page, with a variation 🎛️</h2>
+    <p>Use this when you want a new page that keeps the category, the promise, and the section rhythm of a real page, without copying its copy or assets.</p>
+    <ol class="list">
+      <li>Write the brief from the source page: <code>iloveslop brief</code>.</li>
+      <li>Build the deterministic starter with a palette you choose: <code>iloveslop make</code>.</li>
+      <li>Hand the brief and the starter to an agent with <code>reslop</code> and the five build skills. <code>make</code> is a starting point, not the answer.</li>
+      <li>Score the result. Fix only the named failures and stop at 90 or higher.</li>
+    </ol>
+<pre><code>npx github:srmdn/iloveslop brief https://example.com -o brief.md
+npx github:srmdn/iloveslop make https://example.com -o slop.html --palette blue-cyan
+npx github:srmdn/iloveslop ./slop.html</code></pre>
+    <p>Palette families are listed in <a href="https://github.com/srmdn/iloveslop/blob/main/DIRECTION.md">DIRECTION.md</a>. Pick one per page and do not mix them. <code>make</code> scores 93 when written outside a git repository; inside one with history, R33 drops it to 90.</p>
+  </section>
+
+  <section class="step">
+    <p class="tag">path C</p>
+    <h2>From a page that already exists ♻️</h2>
+    <p>This is the reverse direction. The page is already readable, and the job is to put the defaults back on purpose, with a parody label instead of the original brand.</p>
+    <ol class="list">
+      <li>Write the brief from the existing page, local file or URL.</li>
+      <li>Load <code>reslop</code> with the brief. It maps the page onto the rules and keeps the category and promise, not the sentences.</li>
+      <li>Score the result. Fix only the named failures and stop at 90 or higher.</li>
+    </ol>
+<pre><code>npx github:srmdn/iloveslop brief ./current.html -o brief.md
+npx github:srmdn/iloveslop ./current-slop.html</code></pre>
+    <p>Third party pages always get a fictional brand and a footer label. No real assets, no screenshots of the source, no claim of affiliation. Three worked examples are on the <a href="reslop.html">Reslop results</a> page.</p>
+  </section>
+
+  <section class="notice">
+    <h2>When a brief cannot help 🚧</h2>
+    <p><code>brief</code> needs a target it can open: a URL or a local file. A topic-only prompt like <code>build me a petshop landing page</code> has no target, so <code>brief</code> has nothing to read and <code>make</code> has nothing to build from. Do not invent a URL to get past the error.</p>
+    <p>Use path A instead. The topic is enough material. If you want a similar section rhythm, pick a public page in the same category, generate a brief from that page, and say in the result that it is a parody of that page rather than of the topic.</p>
+    <p>The same fallback applies to a thin brief. Pages behind a login, a bot wall, a consent screen, or a canvas app return little text. Open <code>brief.md</code>: if the hero, headings, and card copy are empty, the brief is thin. Build from the topic, or choose another public page. A brief is source material, not a license to copy.</p>
+    <p>Two more cases where a brief is the wrong tool: a brand new product with no page yet (path A), and a page whose content you own and want to keep word for word. The second is not a parody and belongs outside this workflow.</p>
+  </section>
+
+  <section class="step">
+    <p class="tag">example</p>
+    <h2>The petshop prompt 🐾</h2>
+    <p>A topic-only build, no brief, no source URL. This is the prompt that produced <a href="templates/pawfolio.html">Pawfolio</a> in the gallery, at 97/100 in the repository.</p>
+<pre><code>Read slop.md and DIRECTION.md, then load slop-ui, slop-copy,
+slop-motion, slop-code, and slop-a11y.
+
+Build one self-contained HTML file for a fictional premium petshop
+called Pawfolio. Use the zigzag layout and the orange-pink palette.
+No scripts, no network calls, no real brands, no real customers,
+no real assets.
+
+Add the footer label: "Parody of a fictional petshop. Not affiliated."
+
+Score it with: npx github:srmdn/iloveslop ./pawfolio.html
+Fix only the named failures and stop at 90 or higher.
+Print the score line.</code></pre>
+    <p>No <code>brief</code> call, because there is no page to read. If the agent stalls, the missing piece is usually the layout family or the palette, so name both in the prompt.</p>
+  </section>
+
+  <section>
+    <h2>The same ending for all three 🧮</h2>
+    <p>A page is finished at 90 or higher. Each of the 33 rules is worth 3 points, and shipping at all is worth 1. At most three rules may be skipped, and each skip has to be named.</p>
+<pre><code>slop score: 91/100 (30 of 33 rules, plus the shipping bonus)
+missed: R24 god component, R29 mobile squeeze, R33 single commit glory</code></pre>
+    <p>Report the score line in the pull request. If a rule would weaken security, auth, or data handling, the rule loses. See <a href="https://github.com/srmdn/iloveslop/blob/main/README.md#what-is-never-slop">what is never slop</a>.</p>
+    <p>Ready to build? <a href="install.html">Install the skills</a>, then pick a path above.</p>
+  </section>
+
+  <p class="back"><a href="./">← Back to the slop</a></p>
+
+</main>
+
+<footer class="footer">
+  <p>iloveslop · MIT · built on purpose</p>
+</footer>
+
+<script src="static/js/nav.js" defer></script>
+<script src="static/js/copy-code.js" defer></script>
+</body>
+</html>

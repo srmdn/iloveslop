@@ -66,16 +66,23 @@ function renderPage(data) {
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="static/css/rules.css">
+<link rel="stylesheet" href="static/css/docs-nav.css">
+<link rel="stylesheet" href="static/css/code-copy.css">
 </head>
 <body>
 
 <nav class="nav">
   <a class="logo" href="./">💜 iloveslop</a>
-  <div class="nav-links">
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="docs-nav">
+    <span class="nav-toggle-icon" aria-hidden="true">☰</span>
+    <span>Menu</span>
+  </button>
+  <div class="nav-links" id="docs-nav">
     <a href="rules.html">Rules</a>
     <a href="slop-index.html" class="active">Index</a>
     <a href="reslop.html">Reslop</a>
     <a href="gallery.html">Gallery</a>
+    <a href="workflow.html">Workflow</a>
     <a href="install.html">Install</a>
   </div>
 </nav>
@@ -132,6 +139,8 @@ npm run index:build  # rebuild this page from that file</code></pre>
   <p>iloveslop · MIT · built on purpose</p>
 </footer>
 
+<script src="static/js/nav.js" defer></script>
+<script src="static/js/copy-code.js" defer></script>
 </body>
 </html>
 `;

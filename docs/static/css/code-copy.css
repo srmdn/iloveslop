@@ -1,0 +1,40 @@
+/* code-copy.css - copy button above every docs code block. */
+
+.code-shell {
+  position: relative;
+  margin: 0 0 14px;
+}
+
+.code-shell pre {
+  margin: 0;
+  padding-top: 44px;
+}
+
+.code-copy {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #1b1330;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.76rem;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.code-copy:hover,
+.code-copy:focus-visible {
+  color: #fff;
+  border-color: rgba(168, 85, 247, 0.55);
+}
+
+.code-copy[data-copied="true"] {
+  color: #7ef0c0;
+  border-color: rgba(126, 240, 192, 0.45);
+}

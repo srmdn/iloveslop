@@ -1,0 +1,14 @@
+{
+  "generated": "2026-11-29",
+  "brief": null,
+  "submissions": [
+    {
+      "model": "example/agent",
+      "source": "topic:petshop",
+      "file": "../docs/templates/pawfolio.html",
+      "date": "2026-11-29",
+      "rounds": 1,
+      "notes": "runnable example, the gallery template, zigzag, orange-pink, no scripts"
+    }
+  ]
+}

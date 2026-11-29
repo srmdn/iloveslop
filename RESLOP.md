@@ -12,6 +12,8 @@ Three runs on the same brief. Same rules, same checker, same no-script contract.
 
 All three cleared the 90 floor. The pages are fictional, labeled as parodies, and use no real assets.
 
+The redacted result set is in [data/eval.json](data/eval.json). Same scores, same misses, same rounds, model aliases instead of model names.
+
 ## Notely, 93/100
 
 ![Notely, a fictional workspace and a parody of notion.so, scoring 93 out of 100](docs/assets/reslop/notely.webp)

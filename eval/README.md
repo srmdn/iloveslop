@@ -44,6 +44,8 @@ Paths are relative to the manifest file.
 }
 ```
 
+A runnable example is `eval/manifest.example.json`. It scores the committed gallery template, so it needs no private files.
+
 ## Run
 
 ```
@@ -52,11 +54,18 @@ node scripts/score-eval.js eval/manifest.json
 
 The harness prints a table and writes the full result set to `.local/eval/results.json`, including every miss and every n/a rule. The default stays in the ignored local folder because the file records model names.
 
-If you want a public result set, pass `-o` to a tracked path only after replacing every model field with a stable alias. The public page never needs the model name.
+To publish a result set, add `--redact` (or `--public`). Every model name is replaced with a stable alias, `model-a`, `model-b`, and so on, assigned in the order the manifest lists the submissions. One model keeps one alias. Notes, sources, and the brief path are scrubbed the same way, and the output gains `"redacted": true`.
+
+```
+node scripts/score-eval.js eval/manifest.json --redact -o data/eval.json
+```
+
+This repository publishes one redacted set, `data/eval.json`: three runs with scores, misses, rounds, and aliases only. It is the redacted copy of the same batch described in `RESLOP.md`.
 
 ## What to publish
 
 - The public results in `RESLOP.md`: scores, misses, palettes, and screenshots.
+- The redacted result set in `data/eval.json`.
 - The number of scoring rounds each run needed.
 - The brief, if the source page is public and the brief contains no private data.
 

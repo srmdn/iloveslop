@@ -1,0 +1,100 @@
+{
+  "generated": "2026-11-24",
+  "brief": null,
+  "redacted": true,
+  "results": [
+    {
+      "model": "model-a",
+      "source": "notion.so",
+      "date": "2026-11-24",
+      "score": 93,
+      "max": 100,
+      "accepted": true,
+      "rounds": 2,
+      "misses": [
+        {
+          "id": "R16",
+          "name": "Scroll Reveal Everything",
+          "status": "partial",
+          "detail": "reveal CSS without an observer"
+        },
+        {
+          "id": "R18",
+          "name": "Number Ticker",
+          "status": "fail",
+          "detail": "no counting numbers"
+        },
+        {
+          "id": "R25",
+          "name": "Magic Alignment",
+          "status": "fail",
+          "detail": "only 0 vague identifier(s), the code is too explicit"
+        }
+      ],
+      "na": ["R22", "R23", "R26", "R32"],
+      "notes": "static HTML, no scripts, no real assets, orange-pink"
+    },
+    {
+      "model": "model-b",
+      "source": "notion.so",
+      "date": "2026-11-24",
+      "score": 93,
+      "max": 100,
+      "accepted": true,
+      "rounds": 1,
+      "misses": [
+        {
+          "id": "R16",
+          "name": "Scroll Reveal Everything",
+          "status": "partial",
+          "detail": "reveal CSS without an observer"
+        },
+        {
+          "id": "R18",
+          "name": "Number Ticker",
+          "status": "fail",
+          "detail": "no counting numbers"
+        },
+        {
+          "id": "R25",
+          "name": "Magic Alignment",
+          "status": "fail",
+          "detail": "only 0 vague identifier(s), the code is too explicit"
+        }
+      ],
+      "na": ["R22", "R23", "R26", "R32", "R33"],
+      "notes": "one scoring round, blue-cyan, 722 lines"
+    },
+    {
+      "model": "model-c",
+      "source": "notion.so",
+      "date": "2026-11-24",
+      "score": 91,
+      "max": 100,
+      "accepted": true,
+      "rounds": 1,
+      "misses": [
+        {
+          "id": "R16",
+          "name": "Scroll Reveal Everything",
+          "status": "fail",
+          "detail": "nothing fades up on scroll"
+        },
+        {
+          "id": "R18",
+          "name": "Number Ticker",
+          "status": "fail",
+          "detail": "no counting numbers"
+        },
+        {
+          "id": "R25",
+          "name": "Magic Alignment",
+          "status": "fail",
+          "detail": "only 0 vague identifier(s), the code is too explicit"
+        }
+      ],
+      "na": ["R22", "R23", "R26", "R32", "R33"],
+      "notes": "one scoring round, blue-cyan, 1010 lines"
+    }
+  ]
+}

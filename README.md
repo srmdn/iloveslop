@@ -173,12 +173,20 @@ Three independent runs on the same brief, all scored by the same checker. Differ
 ## GitHub Action
 
 ```yaml
-- uses: srmdn/iloveslop@main
-  with:
-    target: ./docs/index.html
+permissions:
+  contents: read
+  pull-requests: write
+
+steps:
+  - uses: actions/checkout@v4
+  - uses: srmdn/iloveslop@main
+    with:
+      target: ./docs/index.html
 ```
 
 It fails below 90, so a page that starts looking tasteful will block the merge. That is the action working, not a misconfiguration. Defaults are `min: "90"` and the runner's own Chrome; pass `chrome:` if it lives somewhere strange.
+
+On a pull request from the same repository, the action also posts one score comment and updates that same comment on the next run. Fork pull requests get a read-only token, so they receive the step summary instead. Set `comment: "false"` to skip the comment. The `score` and `accepted` outputs are available for later steps.
 
 ## Security
 

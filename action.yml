@@ -17,6 +17,18 @@ inputs:
     description: Path to a Chrome or Chromium binary when the runner has an unusual one.
     required: false
     default: ""
+  comment:
+    description: Post or update one score comment on same-repo pull requests.
+    required: false
+    default: "true"
+
+outputs:
+  score:
+    description: The reported score.
+    value: ${{ steps.score.outputs.score }}
+  accepted:
+    description: Whether the score cleared the 90 floor.
+    value: ${{ steps.score.outputs.accepted }}
 
 runs:
   using: composite
@@ -32,14 +44,70 @@ runs:
       run: npm ci --omit=dev
 
     - name: Score the page
+      id: score
+      continue-on-error: true
       shell: bash
       env:
+        ACTION_PATH: ${{ github.action_path }}
+        REPORT: ${{ runner.temp }}/iloveslop-report.json
         TARGET: ${{ inputs.target }}
         MIN: ${{ inputs.min }}
         CHROME: ${{ inputs.chrome }}
       run: |
-        args=("$TARGET" --min "$MIN")
+        args=("$TARGET" --min "$MIN" --json)
         if [ -n "$CHROME" ]; then
           args+=(--chrome "$CHROME")
         fi
-        node "${{ github.action_path }}/bin/slopcheck.js" "${args[@]}"
+
+        set +e
+        node "$ACTION_PATH/bin/slopcheck.js" "${args[@]}" > "$REPORT"
+        code=$?
+        set -e
+
+        echo "exit=$code" >> "$GITHUB_OUTPUT"
+        if [ -s "$REPORT" ]; then
+          node -e "const r=require(process.argv[1]); console.log('score='+r.score); console.log('accepted='+r.accepted)" "$REPORT" >> "$GITHUB_OUTPUT"
+        fi
+
+    - name: Write the score summary
+      if: always()
+      shell: bash
+      env:
+        ACTION_PATH: ${{ github.action_path }}
+        REPORT: ${{ runner.temp }}/iloveslop-report.json
+        SUMMARY: ${{ runner.temp }}/iloveslop-summary.md
+      run: |
+        if [ -s "$REPORT" ]; then
+          node "$ACTION_PATH/scripts/action-report.js" "$REPORT" "$SUMMARY"
+          cat "$SUMMARY" >> "$GITHUB_STEP_SUMMARY"
+        else
+          echo "iloveslop could not score the page." >> "$GITHUB_STEP_SUMMARY"
+        fi
+
+    - name: Comment on the pull request
+      if: always() && inputs.comment == 'true' && github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+      continue-on-error: true
+      shell: bash
+      env:
+        GH_TOKEN: ${{ github.token }}
+        REPO: ${{ github.repository }}
+        PR: ${{ github.event.pull_request.number }}
+        SUMMARY: ${{ runner.temp }}/iloveslop-summary.md
+      run: |
+        if [ ! -s "$SUMMARY" ]; then
+          exit 0
+        fi
+
+        ids=$(gh api "repos/$REPO/issues/$PR/comments" --paginate --jq '.[] | select(.body | contains("<!-- iloveslop-score -->")) | .id' || true)
+        id=$(printf '%s\n' "$ids" | head -n 1)
+
+        if [ -n "$id" ]; then
+          gh api -X PATCH "repos/$REPO/issues/comments/$id" -F body=@"$SUMMARY" > /dev/null
+        else
+          gh pr comment "$PR" --repo "$REPO" --body-file "$SUMMARY" > /dev/null
+        fi
+
+    - name: Fail below the floor
+      if: always() && steps.score.outputs.exit != '0'
+      shell: bash
+      run: exit 1

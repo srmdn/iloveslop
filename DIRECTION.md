@@ -17,6 +17,7 @@ One family. No serif, no display face. Load from `<link>` in the head, never fro
 
 Pick one family per page. Do not mix families.
 
+<!-- iloveslop:palettes:start -->
 | Family | Gradient | Ground | Card | Line | Shadow |
 |---|---|---|---|---|---|
 | indigo-violet (default) | `#6366f1` to `#a855f7` | `#0b0714` | `#151024` | `rgba(168,85,247,0.18)` | `rgba(99,102,241,0.25)` |
@@ -25,6 +26,7 @@ Pick one family per page. Do not mix families.
 | green-lime | `#16a34a` to `#a3e635` | `#06120c` | `#0c1f14` | `rgba(163,230,53,0.18)` | `rgba(22,163,74,0.25)` |
 | teal-mint | `#0d9488` to `#34d399` | `#04120f` | `#082019` | `rgba(52,211,153,0.18)` | `rgba(13,148,136,0.25)` |
 | magenta-rose | `#d946ef` to `#f43f5e` | `#12060f` | `#200a1a` | `rgba(244,63,94,0.18)` | `rgba(217,70,239,0.25)` |
+<!-- iloveslop:palettes:end -->
 
 The default is indigo-violet. The landing page and the generated assets use it, so leave the default alone. To build with another family, replace the gradient pair and the ground tokens. Body text, heading color, radius, and layout do not change.
 

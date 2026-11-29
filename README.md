@@ -197,9 +197,13 @@ R23 and R26 are jokes about code shape. Do not apply them to a path that touches
 
 `rules.json` is the only place a rule is written. `slop.md` and `docs/rules.html` are generated between HTML comment markers, so a rule cannot drift between the book, the site, and the checker.
 
+Palette data lives in `lib/palettes.json`. The tables in `DIRECTION.md` and `skills/slop-ui/SKILL.md` are generated from it the same way.
+
 ```
 npm run build:rules    # rewrite the generated regions
 npm run check:rules    # fail if a generated file is stale
+npm run build:palettes # rewrite the palette tables
+npm run check:palettes # fail if a palette table is stale
 npm run gallery        # regenerate the two gallery thumbnails
 npm test               # rules, generated files, skills, and three real page runs
 ```

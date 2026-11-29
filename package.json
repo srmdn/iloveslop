@@ -22,6 +22,8 @@
     "test": "node --test",
     "build:rules": "node scripts/build-rules.js",
     "check:rules": "node scripts/build-rules.js --check",
+    "build:palettes": "node scripts/build-palettes.js",
+    "check:palettes": "node scripts/build-palettes.js --check",
     "check:self": "node bin/slopcheck.js ./docs/index.html",
     "assets": "node scripts/shoot-assets.js",
     "gallery": "node scripts/shoot-gallery.js",

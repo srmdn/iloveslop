@@ -49,6 +49,7 @@ Hero:
 
 Pick one per page. Do not mix.
 
+<!-- iloveslop:palettes:start -->
 ```
 indigo-violet   #6366f1 to #a855f7   (default)
 blue-cyan       #2563eb to #06b6d4
@@ -57,6 +58,7 @@ green-lime      #16a34a to #a3e635
 teal-mint       #0d9488 to #34d399
 magenta-rose    #d946ef to #f43f5e
 ```
+<!-- iloveslop:palettes:end -->
 
 The full token set, including ground, card, line, and shadow, is in `DIRECTION.md`. The default stays indigo-violet because the landing page and the generated assets use it.
 

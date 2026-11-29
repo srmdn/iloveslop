@@ -11,6 +11,10 @@ Rules live in `rules.json` and nowhere else. Editing `slop.md` or
 commit: `rules.json`, the matching check in `lib/checks.js`, then
 `npm run build:rules`.
 
+Palette data lives in `lib/palettes.json` and nowhere else. Editing the table in
+`DIRECTION.md` or the list in `skills/slop-ui/SKILL.md` by hand makes CI fail.
+Changing a palette means editing the JSON, then `npm run build:palettes`.
+
 Distribution is `npx`, not npm. Skills install with
 `npx skills add srmdn/iloveslop`, the scorer runs with
 `npx github:srmdn/iloveslop`. This repo is deliberately not published to npm,

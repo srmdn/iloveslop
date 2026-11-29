@@ -18,6 +18,30 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="static/css/landing.css">
+<style>
+  .score-cmd {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 100%;
+  }
+  .score-cmd code { min-width: 0; overflow-wrap: anywhere; }
+  .score-copy {
+    flex: 0 0 auto;
+    padding: 4px 10px;
+    border: 1px solid rgba(168, 85, 247, 0.38);
+    border-radius: 999px;
+    background: rgba(168, 85, 247, 0.18);
+    color: rgba(255, 255, 255, 0.72);
+    font: inherit;
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+  .score-copy:hover { color: #fff; }
+  .score-copy[data-copied="true"] { color: #7ef0c0; }
+</style>
 </head>
 <body>
 
@@ -111,7 +135,7 @@
   <p class="score-label">This page scores itself</p>
   <p class="score-value">91<span>/100</span></p>
   <p class="score-note">30 of 33 rules, plus the shipping bonus. Missed R24, R29 and R33. <a class="score-link" href="https://github.com/srmdn/iloveslop/blob/main/AUDIT.md">Full audit</a></p>
-  <p class="score-cmd"><code>npx github:srmdn/iloveslop ./docs/index.html</code></p>
+  <p class="score-cmd"><code id="score-command">npx github:srmdn/iloveslop ./docs/index.html</code><button class="score-copy" id="copy-score" type="button" aria-label="Copy the score command">Copy</button></p>
 </section>
 
 <section class="faq reveal" id="faq">
@@ -159,6 +183,40 @@ if (learnMore) {
     showSlop();
   });
 }
+
+// copyScore copies the score command or selects it when the clipboard is locked.
+function copyScore() {
+  const command = document.getElementById('score-command');
+  const button = document.getElementById('copy-score');
+  if (!command || !button) return;
+  // copied confirms the copy in the button label.
+  const copied = () => {
+    button.textContent = 'Copied';
+    button.dataset.copied = 'true';
+    clearTimeout(copyScore.timer);
+    copyScore.timer = setTimeout(() => {
+      button.textContent = 'Copy';
+      delete button.dataset.copied;
+    }, 1600);
+  };
+  // select falls back to a text selection.
+  const select = () => {
+    button.textContent = 'Press Ctrl+C';
+    const range = document.createRange();
+    range.selectNodeContents(command);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+  };
+  if (!navigator.clipboard || !navigator.clipboard.writeText) {
+    select();
+    return;
+  }
+  navigator.clipboard.writeText(command.textContent.trim()).then(copied, select);
+}
+const copyScoreButton = document.getElementById('copy-score');
+if (copyScoreButton) copyScoreButton.addEventListener('click', copyScore);
+
 // io observes the reveals
 const io = new IntersectionObserver((entries) => {
   entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add('in'); });

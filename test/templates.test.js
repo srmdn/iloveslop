@@ -21,6 +21,21 @@ test('the gallery links to every published template', () => {
   }
 });
 
+test('the gallery shows a thumbnail for every template', () => {
+  const html = fs.readFileSync(GALLERY, 'utf8');
+  for (const template of TEMPLATES) {
+    const thumb = `assets/gallery/${template.file.replace('.html', '.webp')}`;
+    const file = path.join(ROOT, 'docs', thumb);
+    assert.ok(fs.existsSync(file), `${thumb} is missing`);
+    assert.ok(fs.statSync(file).size > 1000, `${thumb} is too small to be a screenshot`);
+
+    const escaped = thumb.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const img = html.match(new RegExp(`<img[^>]+src="${escaped}"[^>]*>`));
+    assert.ok(img, `gallery does not show ${thumb}`);
+    assert.match(img[0], /alt="[^"]+"/, `${thumb} has no alt text`);
+  }
+});
+
 test('the templates are self-contained', () => {
   for (const template of TEMPLATES) {
     const html = fs.readFileSync(path.join(ROOT, 'docs/templates', template.file), 'utf8');

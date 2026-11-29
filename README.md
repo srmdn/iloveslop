@@ -200,6 +200,7 @@ R23 and R26 are jokes about code shape. Do not apply them to a path that touches
 ```
 npm run build:rules    # rewrite the generated regions
 npm run check:rules    # fail if a generated file is stale
+npm run gallery        # regenerate the two gallery thumbnails
 npm test               # rules, generated files, skills, and three real page runs
 ```
 

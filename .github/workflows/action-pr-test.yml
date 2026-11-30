@@ -20,3 +20,5 @@ jobs:
         with:
           target: ./docs/index.html
           min: "90"
+
+# second run checks the comment update

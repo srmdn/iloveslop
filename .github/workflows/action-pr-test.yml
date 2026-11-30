@@ -1,0 +1,22 @@
+name: action pr test
+
+# Temporary workflow for a test pull request. Not for main.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Score the landing page and comment
+        uses: ./
+        with:
+          target: ./docs/index.html
+          min: "90"

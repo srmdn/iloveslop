@@ -18,7 +18,7 @@ jobs:
       - name: Score the landing page and comment
         uses: ./
         with:
-          target: ./docs/index.html
+          target: ./docs/templates/pawfolio.html
           min: "90"
 
 # second run checks the comment update

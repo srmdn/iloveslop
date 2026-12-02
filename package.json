@@ -33,7 +33,7 @@
     "check:index": "node scripts/build-index.js --check"
   },
   "dependencies": {
-    "puppeteer-core": "^25.18.1"
+    "puppeteer-core": "^25.19.0"
   },
   "engines": {
     "node": ">=22.12"

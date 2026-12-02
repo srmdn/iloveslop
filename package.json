@@ -36,7 +36,7 @@
     "puppeteer-core": "^25.18.1"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   },
   "keywords": [
     "ai-slop",

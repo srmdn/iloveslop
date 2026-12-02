@@ -132,9 +132,9 @@ npx github:srmdn/iloveslop ./docs/index.html
 
 Flags: `--json` for machines, `--quiet` for one line, `--min <n>` to fail below a floor, `--chrome <path>` when the binary is somewhere unusual.
 
-It needs Node 20 or newer and a Chrome or Chromium binary. Nothing else.
+It needs Node 22.12 or newer and a Chrome or Chromium binary. Nothing else.
 
-This site scores 91/100, and the three misses are named in `AUDIT.md`.
+This site scores 91/100, and the three misses are named in `AUDIT.md`. That 91 is the score inside a clone, where R33 can read the local git history. Scored straight from the live URL, the same page reports 94, because R33 has no history to read and counts as not applicable.
 
 ## Write a parody brief
 
